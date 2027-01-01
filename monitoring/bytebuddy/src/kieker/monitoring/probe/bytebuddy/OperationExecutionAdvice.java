@@ -91,7 +91,7 @@ public class OperationExecutionAdvice {
 		return data;
 	}
 
-	@Advice.OnMethodExit
+	@Advice.OnMethodExit(onThrowable = Throwable.class)
 	public static void exit(
 			@Advice.Enter final OperationStartData startData,
 			@Advice.Origin final String operationSignature,
